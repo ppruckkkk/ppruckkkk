@@ -6,8 +6,7 @@
 
 Computer science Kasetsart University Sriracha campus
 
-## About Me
-## Experience
+##Experience
 
 Internship at Hutchison ports thailand (5/5/26 - 30/10/26)
 
