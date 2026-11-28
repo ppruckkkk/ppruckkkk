@@ -2,6 +2,7 @@
 
 นิยามตาม [CISPP](https://www.isc2.org/certifications/cissp/cissp-student-glossary#Ciphertext)
 - The altered form of a plaintext message, so as to be unreadable for anyone except the intended recipients. Something that has been turned into a secret.
+
 นิยามตาม [NIST Glossary](https://csrc.nist.gov/glossary/term/ciphertext)
 - Data in its encrypted form.
 
