@@ -1,4 +1,7 @@
+# Hi , I'm Pruck 
+
 ![profile](./img/profile.jpg)
-## NAME
+
+**keerati samroeng**
 - Mr. keerati samroeng
-- Pruck
+
