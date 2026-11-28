@@ -15,6 +15,7 @@ Time attendance system
 - Built check-in/check-out with face recognition, GPS zone validation and liveness detection, running client-side with MediaPipe FaceMesh and ONNX Runtime Web (ArcFace / MobileFaceNet)
 - Implemented a face enrollment and approval workflow, plus a face image quality check for enrolled photos
 - Built attendance history and reporting pages for HR
+
 Develop Activity Feedback Form
 - Developed an activity feedback form in Oracle APEX to collect participant responses after training sessions
 - Built a QR-code check-in flow: each course session generates a QR code (via QRious) that links to the attendance page with a unique token
