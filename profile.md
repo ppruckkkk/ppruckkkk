@@ -40,6 +40,12 @@
 
 ---
 
+## 🌐 Languages
+- Thai
+- English (TOEIC score: 730)
+
+---
+
 ## 🎓 Education
 
 **Kasetsart University, Sriracha Campus**
