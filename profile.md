@@ -3,7 +3,8 @@
 ![profile](./img/profile.jpg)
 
 **Keerati Samroeng**
-Computer Science student, Kasetsart University, Sriracha Campus
+
+>Computer Science student, Kasetsart University, Sriracha Campus
 
 ---
 
